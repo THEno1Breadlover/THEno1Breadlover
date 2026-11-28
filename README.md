@@ -1,5 +1,5 @@
   # 🍞. 
-<img width="360" height="590" alt="IMG_72aa15ad-6581-4edf-811c-2931ddcec8e6" src="https://github.com/user-attachments/assets/3bb55827-1b8a-4005-8491-b8d367a85de0" /> 
+<img width="180" height="295" alt="IMG_72aa15ad-6581-4edf-811c-2931ddcec8e6" src="https://github.com/user-attachments/assets/3bb55827-1b8a-4005-8491-b8d367a85de0" /> 
 
 
  
