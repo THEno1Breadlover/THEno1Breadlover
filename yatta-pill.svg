@@ -1,0 +1,22 @@
+<svg width="185" height="28" viewBox="0 0 185 28" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="yattaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF80C0" />
+      <stop offset="50%" stop-color="#FCE172" />
+      <stop offset="100%" stop-color="#6CB8F6" />
+    </linearGradient>
+
+    <linearGradient id="gloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.0" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="183" height="26" rx="14" fill="url(#yattaGrad)" stroke="#d98cb3" stroke-width="1"/>
+  <rect x="3" y="2" width="179" height="12" rx="10" fill="url(#gloss)" />
+
+  <text x="50%" y="18" font-family="sans-serif" font-size="12" font-weight="600" fill="#332233" text-anchor="middle">
+    } 🍬 Candy thrown.
+  </text>
+</svg>
+
