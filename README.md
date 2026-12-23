@@ -1,5 +1,6 @@
   # 🍞. 
-<img width="180" height="295" alt="IMG_72aa15ad-6581-4edf-811c-2931ddcec8e6" src="https://github.com/user-attachments/assets/3bb55827-1b8a-4005-8491-b8d367a85de0" /> 
+  ![My Image](IMG_0528facc-e204-4472-9c7a-08aad9aae23c.jpg)
+
 
 
  
@@ -9,9 +10,9 @@
 
 
 
-୨୧.. . 
+! . Yatta & Cocoa kin. ! Dbls iwc. 
 
-
+★ . Looey Yume, Dbls dni. 
 
 C+H encouraged, iwcuf. 
 
@@ -20,13 +21,14 @@ Normally at::.Dw area,docks,island.
 
 𝄞 . ༄. 
 
-
-
-Dbls please dni. 
+ 
 
 W2iuf. 
 
+!. genderflux & pansexual. 
 
 Name says dni=dni.unless it says something like 'dniuf ' or 'dniuid '
  
 🍫⭐🍞
+
+ [ Art belongs to its rightful owner. ]
