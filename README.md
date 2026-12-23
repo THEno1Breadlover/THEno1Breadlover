@@ -3,7 +3,7 @@
 
 
  
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=D4A373&width=435&lines=Lets+go+to+heaven.;Lets+go+to+heaven.;A+fun+farewell+For+me+and+you;%2C+just+the+two+of+us.;Lets+go%2C+lets+go+to+heaven;In+a+sky+just+For+us%2C+;Never+to+be+bothered;By+anyone+anymore.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=CD7C4C&width=435&lines=But+with+you+and+me%2C+;fluency.%2C+;Our+contiguity+will+rival+;What+you+had.+;We+live+in+harmony%2C+happily;%2C+or+so+I+testify;Just+how+our+life+together;Was+refined.)](https://git.io/typing-svg)
 
 <br clear="both"/>
 
